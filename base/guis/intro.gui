@@ -5,9 +5,6 @@ windowDef Desktop {
 	onESC {
 			set	"cmd"	"startgame" ;		
 	}
-	onTime 1000	{
-		set	"cmd"	"play gui_intromusic";
-	}
 	//onTime 4500	{
 	//	set	"cmd"	"startgame" ;
 	//}
